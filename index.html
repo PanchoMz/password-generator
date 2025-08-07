@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Generate a <span class="highlight">random password</span></h1>
+        <p>Never use an insecure password again.</p>
+        <button id="generate-btn">Generate passwords</button>
+        <input type="number" id="length-input" placeholder="  Set length: (4-30)" min="4" max="30" />
+        <div class="password-boxes">
+            <div class="password-wrapper">
+                <input type="text" id="password1" readonly placeholder="••••••••" />
+                <button class="copy-btn" onclick="copyToClipboard('password1')">📋</button>
+            </div>
+            <div class="password-wrapper">
+                <input type="text" id="password2" readonly placeholder="••••••••" />
+                <button class="copy-btn" onclick="copyToClipboard('password2')">📋</button>
+            </div>
+        </div>
+
+    </div>
+    <script src="index.js"></script>
+</body>
+
+</html>
